@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>ANAFRES</title>
+
+  <style>
+    body {
+      
+       background-image: url(brasa.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  font-family: Arial, sans-serif;
+  margin:0;
+  text-align:center;
+}
+    .titulo {
+      font-size: 56px;
+      font-weight: bold;
+      font-style: italic;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      margin: 40px 0;
+      background: linear-gradient(90deg,#ffdd59,#ff9f43,#ff6b2d,#c0392b,#ffdd59);
+      background-size: 300% 300%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: fuegoTexto 3s infinite linear;
+      text-shadow: 0 0 25px rgba(255,94,0,.8);
+    }
+
+    @keyframes fuegoTexto {
+      from { background-position: 0% 50%; }
+      to { background-position: 100% 50%; }
+    }
+
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      padding: 40px;
+    }
+    .item {
+      width: 260px;
+      text-decoration: none;
+      color: rgb(233, 42, 42);
+      animation: flotar 2.5s ease-in-out infinite;
+      transition: transform .3s ease;
+    }
+
+    .item:hover {
+      animation-play-state: paused;
+      transform: scale(1.12);
+    }
+    .img-box {
+      width: 260px;
+      height: 260px;
+      border-radius: 30px;
+      overflow: hidden;
+      transition: box-shadow .3s ease;
+    }
+
+    .img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .item:hover .img-box {
+      box-shadow:
+        0 30px 50px rgba(209, 67, 67, 0.7),
+        0 0 40px rgba(255,94,0,.8);
+    }
+    .nombre {
+      margin-top: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    @keyframes flotar {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+    .boton {
+      margin: 40px 10px 60px;
+      background-color: #809bf1;
+      color: #000;
+      font-size: 20px;
+      padding: 15px 35px;
+      border-radius: 30px;
+      text-decoration: none;
+      display: inline-block;
+      transition: all .3s ease;
+    }
+
+    .boton:hover {
+      background-color: #c70039;
+      color: #fff;
+      transform: scale(1.1);
+      box-shadow: 0 10px 20px rgba(0,0,0,.5);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1 class="titulo">Catálogo</h1>
+
+  <div class="galeria">
+
+    <a href="ANA1.html" class="item">
+      <div class="img-box">
+        <img src="c2.jpg">
+      </div>
+      <div class="nombre">Anafres redondos</div>
+    </a>
+
+    <a href="ANA2.html" class="item">
+      <div class="img-box">
+        <img src="tapa3.jpg">
+      </div>
+      <div class="nombre">Anafres con tapa</div>
+    </a>
+    <a href="ANA3.html" class="item">
+      <div class="img-box">
+        <img src="p1.jpg">
+      </div>
+      <div class="nombre">Anafres pequeño</div>
+    </a>
+    <a href="ANA4.html" class="item">
+      <div class="img-box">
+        <img src="g1.jpg">
+      </div>
+      <div class="nombre">Anafres grandes</div>
+    </a>
+
+    <a href="porton.html" class="item">
+      <div class="img-box">
+        <img src="por1.jpg">
+      </div>
+      <div class="nombre">Portones</div>
+    </a>
+  </div>
+
+  <a href="index.html" class="boton">Menú</a>
+  <a href="contactossss.html" class="boton">Contacto</a>
+
+</body>
+</html>

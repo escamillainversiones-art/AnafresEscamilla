@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Redes Sociales</title>
+
+<style>
+
+body {
+    background-image: url("brasa.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+    min-height: 100vh;
+
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contenedor {
+    width: 92%;
+    max-width: 500px;
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.titulo {
+    margin-top: 40px;
+    margin-bottom: 35px;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    color: white;
+
+    text-align: center;
+
+    text-shadow:
+        0 0 5px white,
+        0 0 15px #00ffff;
+}
+
+.redes {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+    justify-items: center;
+}
+
+
+.red {
+    position: relative;
+
+    width: 100%;
+    min-height: 170px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    box-sizing: border-box;
+
+    text-decoration: none;
+    color: white;
+
+    border-radius: 25px;
+
+    background: rgba(20, 20, 20, 0.75);
+
+    border: 2px solid rgba(255,255,255,0.35);
+
+    overflow: hidden;
+
+    backdrop-filter: blur(8px);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.red::before {
+    content: "";
+
+    position: absolute;
+
+    inset: -3px;
+
+    border-radius: 27px;
+
+    background: linear-gradient(
+        45deg,
+        transparent,
+        #00ffff,
+        transparent,
+        #ff00ff,
+        transparent,
+        #00ffff,
+        transparent
+    );
+
+    background-size: 400% 400%;
+
+    animation: luces 5s linear infinite;
+
+    z-index: -1;
+}
+
+
+@keyframes luces {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+}
+
+.red:hover {
+    transform: translateY(-8px) scale(1.03);
+
+    box-shadow:
+        0 0 10px #00ffff,
+        0 0 25px #00ffff,
+        0 0 45px rgba(0,255,255,0.6);
+}
+
+
+.logo {
+    width: 75px;
+    height: 75px;
+
+    object-fit: contain;
+
+    margin-bottom: 12px;
+
+    filter:
+        drop-shadow(0 0 5px rgba(255,255,255,0.7))
+        drop-shadow(0 0 12px rgba(0,255,255,0.7));
+
+    transition: transform 0.3s ease;
+}
+
+
+.red:hover .logo {
+    transform: scale(1.12);
+}
+
+
+.nombre {
+    font-size: 19px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    color: white;
+
+    text-shadow:
+        0 0 5px rgba(255,255,255,0.8),
+        0 0 10px rgba(0,255,255,0.6);
+}
+
+
+.whatsapp {
+    grid-column: span 2;
+
+    width: 50%;
+}
+
+
+.botones {
+    width: 100%;
+
+    margin: 50px 0 70px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+}
+
+
+.boton {
+    background-color: #809bf1;
+
+    color: #000;
+
+    font-size: 20px;
+
+    padding: 15px 35px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+
+    box-shadow:
+        0 10px 20px rgba(0,0,0,0.4);
+}
+
+
+.boton:hover {
+    background-color: #c70039;
+
+    color: #fff;
+
+    transform: scale(1.1);
+
+    box-shadow:
+        0 20px 35px rgba(0,0,0,0.6);
+}
+
+@media (max-width: 500px) {
+
+    .titulo {
+        font-size: 25px;
+        margin-top: 30px;
+    }
+
+    .redes {
+        gap: 15px;
+    }
+
+    .red {
+        min-height: 155px;
+    }
+
+    .logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .nombre {
+        font-size: 16px;
+    }
+
+    .whatsapp {
+        width: 60%;
+    }
+
+    .botones {
+        gap: 15px;
+        margin-top: 40px;
+    }
+
+    .boton {
+        font-size: 18px;
+        padding: 13px 28px;
+    }
+}
+
+
+@media (max-width: 350px) {
+
+    .redes {
+        grid-template-columns: 1fr;
+    }
+
+    .whatsapp {
+        grid-column: span 1;
+        width: 100%;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<div class="contenedor">
+
+    <div class="titulo">
+        Síguenos en nuestras redes
+    </div>
+
+
+    <div class="redes">
+
+        <a
+            class="red"
+            href="https://www.tiktok.com/@escamilla.inversi "
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <img
+                class="logo"
+                src="tikitiki.jpg"
+                alt="TikTok"
+            >
+
+            <div class="nombre">
+                TikTok
+            </div>
+
+        </a>
+
+        <a
+            class="red"
+            href="https://www.facebook.com/share/1DLD49sfeF/ "
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <img
+                class="logo"
+                src="face.jpg"
+                alt="Facebook"
+            >
+
+            <div class="nombre">
+                Facebook
+            </div>
+
+        </a>
+
+        <a
+            class="red whatsapp"
+            href="https://wa.me/93146125"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <img
+                class="logo"
+                src="what.jpg"
+                alt="WhatsApp"
+            >
+
+            <div class="nombre">
+                WhatsApp
+            </div>
+
+        </a>
+
+
+    </div>
+
+</div>
+
+<div class="botones">
+
+    <a
+        href="index.html"
+        class="boton"
+    >
+        Inicio
+    </a>
+
+
+    <a
+        href="catalogo.html"
+        class="boton"
+    >
+        Catálogo
+    </a>
+
+</div>
+
+
+</body>
+</html>
